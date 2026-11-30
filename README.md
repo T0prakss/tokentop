@@ -90,6 +90,16 @@ tokentop prices every API response from its `usage` block (input, output, 5-minu
 
 Some billed requests never show up as transcript lines, such as interrupted streams and title generation. To cover them, tokentop reconciles each session with the running totals Claude Code itself records, and adds only the missing difference. On the author's machine, **37 of 37 sessions matched Claude Code's own cost to the cent**.
 
+For comparison, adding up only the transcript lines undercounts. On the same 35 sessions:
+
+| | Total | vs. Claude Code's own total | Sessions exact to the cent |
+| --- | --- | --- | --- |
+| Claude Code (`cost-state`) | $274.86 | (reference) | (reference) |
+| **tokentop** | **$274.86** | **0.00%** | **35 / 35** |
+| ccusage 20.1.2 | $266.55 | −3.03% (worst session −13.7%) | 2 / 35 |
+
+ccusage is a great tool, and this isn't a knock on it. It counts exactly what's in the transcripts; the gap comes from billed requests that never get a transcript line. You can reproduce this on your own logs: `tokentop report --json` vs `npx ccusage session --json`.
+
 These are API list prices. On a Pro/Max subscription they tell you what the same usage would cost on the API, not what you pay.
 
 ## Privacy
