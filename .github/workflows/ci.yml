@@ -3,14 +3,24 @@ on:
   push:
   pull_request:
 
+# A newer push to the same branch cancels the older, still-running workflow.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         node: [18, 20, 22, 24]
+        include:
+          # Hosted macOS runners are capacity-limited; one job covers the platform.
+          - os: macos-latest
+            node: 24
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
