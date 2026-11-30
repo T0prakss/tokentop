@@ -1,0 +1,42 @@
+{
+  "name": "tokentop",
+  "version": "0.1.0",
+  "description": "htop for AI coding agents — live tokens, cost and tool calls for every Claude Code session. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "tokentop": "bin/tokentop.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "start": "node bin/tokentop.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "ai-agents",
+    "llm",
+    "tokens",
+    "cost",
+    "usage",
+    "tui",
+    "htop",
+    "cli",
+    "monitor"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/T0prakss/tokentop.git"
+  },
+  "homepage": "https://github.com/T0prakss/tokentop#readme",
+  "bugs": {
+    "url": "https://github.com/T0prakss/tokentop/issues"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="632" viewBox="0 0 1024 632">
+<rect width="1024" height="632" rx="10" fill="#0f1117"/>
+<rect width="1024" height="30" rx="10" fill="#1c1f29"/><rect y="20" width="1024" height="10" fill="#1c1f29"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="512" y="20" fill="#9ca3af" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13">npx tokentop</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" xml:space="preserve">
+<rect x="16.0" y="32" width="84.0" height="19" fill="#d4d4d8"/>
+<text x="24.4" y="46" fill="#0f1117" font-weight="700">tokentop</text>
+<text x="108.4" y="46" fill="#71717a">v0.1.0</text>
+<text x="721.6" y="46" fill="#4ade80">●</text>
+<text x="738.4" y="46" fill="#4ade80">3</text>
+<text x="755.2" y="46" fill="#4ade80">live</text>
+<text x="797.2" y="46" fill="#71717a">·</text>
+<text x="814.0" y="46" fill="#d4d4d8">12</text>
+<text x="839.2" y="46" fill="#d4d4d8">sessions</text>
+<text x="914.8" y="46" fill="#71717a">·</text>
+<text x="931.6" y="46" fill="#d4d4d8">20:51:27</text>
+<text x="24.4" y="65" fill="#71717a">Today</text>
+<text x="74.8" y="65" fill="#d4d4d8" font-weight="700">$7.82</text>
+<text x="142.0" y="65" fill="#71717a">Last</text>
+<text x="184.0" y="65" fill="#71717a">hour</text>
+<text x="226.0" y="65" fill="#d4d4d8" font-weight="700">$7.82</text>
+<text x="293.2" y="65" fill="#71717a">7</text>
+<text x="310.0" y="65" fill="#71717a">days</text>
+<text x="352.0" y="65" fill="#d4d4d8" font-weight="700">$69.33</text>
+<text x="427.6" y="65" fill="#71717a">Today</text>
+<text x="478.0" y="65" fill="#71717a">tokens</text>
+<text x="536.8" y="65" fill="#d4d4d8">11M</text>
+<text x="570.4" y="65" fill="#71717a">(160K</text>
+<text x="620.8" y="65" fill="#71717a">out)</text>
+<text x="24.4" y="84" fill="#71717a">Burn</text>
+<text x="301.6" y="84" fill="#22d3ee" textLength="277.2" lengthAdjust="spacingAndGlyphs">▄▂▄▄▁▃▂▄▃▃▅▃▅▅▃▅▅▆▆▆▆▅█▆▅█▅▆▅██▅▂</text>
+<text x="578.8" y="84" fill="#71717a">│</text>
+<text x="595.6" y="84" fill="#71717a">last</text>
+<text x="637.6" y="84" fill="#71717a">60m</text>
+<text x="671.2" y="84" fill="#71717a">·</text>
+<text x="688.0" y="84" fill="#71717a">now</text>
+<text x="721.6" y="84" fill="#d4d4d8" font-weight="700">$7.82/h</text>
+<text x="16.0" y="103" fill="#71717a" textLength="991.2" lengthAdjust="spacingAndGlyphs">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="24.4" y="122" fill="#d4d4d8" font-weight="700">api-server</text>
+<text x="116.8" y="122" fill="#71717a">·</text>
+<text x="133.6" y="122" fill="#d4d4d8">Add</text>
+<text x="167.2" y="122" fill="#d4d4d8">rate</text>
+<text x="209.2" y="122" fill="#d4d4d8">limiting</text>
+<text x="284.8" y="122" fill="#d4d4d8">to</text>
+<text x="310.0" y="122" fill="#d4d4d8">/v1/orders</text>
+<text x="24.4" y="141" fill="#4ade80">●</text>
+<text x="41.2" y="141" fill="#4ade80">live</text>
+<text x="100.0" y="141" fill="#71717a">branch</text>
+<text x="158.8" y="141" fill="#d4d4d8">main</text>
+<text x="217.6" y="141" fill="#71717a">cwd</text>
+<text x="251.2" y="141" fill="#d4d4d8">/home/dev/api-server</text>
+<text x="444.4" y="141" fill="#71717a">id</text>
+<text x="469.6" y="141" fill="#6b7280">demo-1</text>
+<text x="24.4" y="160" fill="#71717a">Cost</text>
+<text x="66.4" y="160" fill="#d4d4d8" font-weight="700">$2.39</text>
+<text x="133.6" y="160" fill="#71717a">Turns</text>
+<text x="184.0" y="160" fill="#d4d4d8">33</text>
+<text x="226.0" y="160" fill="#71717a">Prompts</text>
+<text x="293.2" y="160" fill="#d4d4d8">1</text>
+<text x="326.8" y="160" fill="#71717a">Duration</text>
+<text x="402.4" y="160" fill="#d4d4d8">23m</text>
+<text x="452.8" y="160" fill="#71717a">Last</text>
+<text x="494.8" y="160" fill="#71717a">hour</text>
+<text x="536.8" y="160" fill="#d4d4d8">$2.39</text>
+<text x="24.4" y="179" fill="#71717a">Tokens</text>
+<text x="83.2" y="179" fill="#d4d4d8">in</text>
+<text x="108.4" y="179" fill="#d4d4d8">780</text>
+<text x="142.0" y="179" fill="#d4d4d8">·</text>
+<text x="158.8" y="179" fill="#d4d4d8">out</text>
+<text x="192.4" y="179" fill="#d4d4d8">53K</text>
+<text x="226.0" y="179" fill="#d4d4d8">·</text>
+<text x="242.8" y="179" fill="#d4d4d8">cache</text>
+<text x="293.2" y="179" fill="#d4d4d8">write</text>
+<text x="343.6" y="179" fill="#d4d4d8">88K</text>
+<text x="377.2" y="179" fill="#d4d4d8">·</text>
+<text x="394.0" y="179" fill="#d4d4d8">cache</text>
+<text x="444.4" y="179" fill="#d4d4d8">read</text>
+<text x="486.4" y="179" fill="#d4d4d8">3.1M</text>
+<text x="545.2" y="179" fill="#71717a">Cache</text>
+<text x="595.6" y="179" fill="#71717a">hit</text>
+<text x="629.2" y="179" fill="#4ade80">97%</text>
+<text x="24.4" y="198" fill="#71717a">Burn</text>
+<text x="377.2" y="198" fill="#22d3ee" textLength="201.6" lengthAdjust="spacingAndGlyphs">▄▇▄▇▄▆▆▄▄▆▂▆▄▅▆▆▆▂▅█▄█▅▅</text>
+<text x="578.8" y="198" fill="#71717a">│</text>
+<text x="595.6" y="198" fill="#71717a">last</text>
+<text x="637.6" y="198" fill="#71717a">60m</text>
+<text x="24.4" y="236" fill="#71717a">MODELS</text>
+<text x="520.0" y="236" fill="#71717a">TOOLS</text>
+<text x="24.4" y="255" fill="#d4d4d8">opus-5.5</text>
+<text x="167.2" y="255" fill="#d4d4d8">$2.39</text>
+<text x="217.6" y="255" fill="#71717a">33</text>
+<text x="242.8" y="255" fill="#71717a">turns</text>
+<text x="520.0" y="255" fill="#d4d4d8">Bash</text>
+<text x="704.8" y="255" fill="#d4d4d8">10</text>
+<text x="730.0" y="255" fill="#c084fc" textLength="252.0" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text>
+<text x="520.0" y="274" fill="#d4d4d8">WebFetch</text>
+<text x="713.2" y="274" fill="#d4d4d8">4</text>
+<text x="730.0" y="274" fill="#c084fc" textLength="100.8" lengthAdjust="spacingAndGlyphs">████████████</text>
+<text x="520.0" y="293" fill="#d4d4d8">Task</text>
+<text x="713.2" y="293" fill="#d4d4d8">4</text>
+<text x="730.0" y="293" fill="#c084fc" textLength="100.8" lengthAdjust="spacingAndGlyphs">████████████</text>
+<text x="520.0" y="312" fill="#d4d4d8">Read</text>
+<text x="713.2" y="312" fill="#d4d4d8">3</text>
+<text x="730.0" y="312" fill="#c084fc" textLength="75.6" lengthAdjust="spacingAndGlyphs">█████████</text>
+<text x="520.0" y="331" fill="#d4d4d8">Glob</text>
+<text x="713.2" y="331" fill="#d4d4d8">2</text>
+<text x="730.0" y="331" fill="#c084fc" textLength="50.4" lengthAdjust="spacingAndGlyphs">██████</text>
+<text x="520.0" y="350" fill="#d4d4d8">Edit</text>
+<text x="713.2" y="350" fill="#d4d4d8">2</text>
+<text x="730.0" y="350" fill="#c084fc" textLength="50.4" lengthAdjust="spacingAndGlyphs">██████</text>
+<text x="520.0" y="369" fill="#d4d4d8">Write</text>
+<text x="713.2" y="369" fill="#d4d4d8">2</text>
+<text x="730.0" y="369" fill="#c084fc" textLength="50.4" lengthAdjust="spacingAndGlyphs">██████</text>
+<text x="520.0" y="388" fill="#d4d4d8">Grep</text>
+<text x="713.2" y="388" fill="#d4d4d8">1</text>
+<text x="730.0" y="388" fill="#c084fc" textLength="25.2" lengthAdjust="spacingAndGlyphs">███</text>
+<text x="24.4" y="426" fill="#71717a">ACTIVITY</text>
+<text x="100.0" y="426" fill="#71717a">(newest</text>
+<text x="167.2" y="426" fill="#71717a">first)</text>
+<text x="24.4" y="445" fill="#6b7280">20:51:27</text>
+<text x="108.4" y="445" fill="#c084fc">Bash</text>
+<text x="234.4" y="445" fill="#d4d4d8">npm</text>
+<text x="268.0" y="445" fill="#d4d4d8">test</text>
+<text x="310.0" y="445" fill="#d4d4d8">--</text>
+<text x="335.2" y="445" fill="#d4d4d8">--run</text>
+<text x="385.6" y="445" fill="#d4d4d8">orders</text>
+<text x="24.4" y="464" fill="#6b7280">20:50:39</text>
+<text x="108.4" y="464" fill="#60a5fa">claude</text>
+<text x="234.4" y="464" fill="#71717a">Tests</text>
+<text x="284.8" y="464" fill="#71717a">pass</text>
+<text x="326.8" y="464" fill="#71717a">locally.</text>
+<text x="402.4" y="464" fill="#71717a">Running</text>
+<text x="469.6" y="464" fill="#71717a">the</text>
+<text x="503.2" y="464" fill="#71717a">full</text>
+<text x="545.2" y="464" fill="#71717a">suite</text>
+<text x="595.6" y="464" fill="#71717a">before</text>
+<text x="654.4" y="464" fill="#71717a">opening</text>
+<text x="721.6" y="464" fill="#71717a">the</text>
+<text x="755.2" y="464" fill="#71717a">PR.</text>
+<text x="24.4" y="483" fill="#6b7280">20:49:56</text>
+<text x="108.4" y="483" fill="#c084fc">Edit</text>
+<text x="234.4" y="483" fill="#d4d4d8">src/middleware/rateLimit.ts</text>
+<text x="24.4" y="502" fill="#6b7280">20:49:13</text>
+<text x="108.4" y="502" fill="#c084fc">Glob</text>
+<text x="234.4" y="502" fill="#d4d4d8">src/**/*.ts</text>
+<text x="24.4" y="521" fill="#6b7280">20:48:29</text>
+<text x="108.4" y="521" fill="#c084fc">WebFetch</text>
+<text x="234.4" y="521" fill="#d4d4d8">https://www.rfc-editor.org/rfc/rfc6585</text>
+<text x="24.4" y="540" fill="#6b7280">20:47:46</text>
+<text x="108.4" y="540" fill="#60a5fa">claude</text>
+<text x="234.4" y="540" fill="#71717a">The</text>
+<text x="268.0" y="540" fill="#71717a">flake</text>
+<text x="318.4" y="540" fill="#71717a">comes</text>
+<text x="368.8" y="540" fill="#71717a">from</text>
+<text x="410.8" y="540" fill="#71717a">a</text>
+<text x="427.6" y="540" fill="#71717a">shared</text>
+<text x="486.4" y="540" fill="#71717a">fixture;</text>
+<text x="562.0" y="540" fill="#71717a">isolating</text>
+<text x="646.0" y="540" fill="#71717a">it</text>
+<text x="671.2" y="540" fill="#71717a">per</text>
+<text x="704.8" y="540" fill="#71717a">test.</text>
+<text x="24.4" y="559" fill="#6b7280">20:47:03</text>
+<text x="108.4" y="559" fill="#c084fc">Bash</text>
+<text x="234.4" y="559" fill="#d4d4d8">npm</text>
+<text x="268.0" y="559" fill="#d4d4d8">test</text>
+<text x="310.0" y="559" fill="#d4d4d8">--</text>
+<text x="335.2" y="559" fill="#d4d4d8">--run</text>
+<text x="385.6" y="559" fill="#d4d4d8">orders</text>
+<text x="24.4" y="578" fill="#6b7280">20:46:20</text>
+<text x="108.4" y="578" fill="#c084fc">Write</text>
+<text x="234.4" y="578" fill="#d4d4d8">test/rateLimit.test.ts</text>
+<rect x="16.0" y="583" width="991.2" height="19" fill="#d4d4d8"/>
+<text x="24.4" y="597" fill="#0f1117">↑↓</text>
+<text x="49.6" y="597" fill="#0f1117">scroll</text>
+<text x="116.8" y="597" fill="#0f1117">esc</text>
+<text x="150.4" y="597" fill="#0f1117">back</text>
+<text x="200.8" y="597" fill="#0f1117">q</text>
+<text x="217.6" y="597" fill="#0f1117">quit</text>
+</g>
+</svg>
