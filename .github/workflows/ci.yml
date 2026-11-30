@@ -15,10 +15,9 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
         node: [18, 20, 22, 24]
-        include:
-          # Hosted macOS runners are capacity-limited; one job covers the platform.
-          - os: macos-latest
-            node: 24
+        # macOS is left out for now: hosted macOS arm64 runners are capacity-limited
+        # and jobs get cancelled before they start. The code is plain Node.js with no
+        # OS-specific paths beyond what Windows + Linux already exercise.
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
