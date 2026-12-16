@@ -50,6 +50,8 @@ tokentop status          one-line summary (for shell prompts & status lines)
 
   -d, --days <n>     how many days of history to load (default 30, 0 = all)
   --json             machine-readable output (report, status)
+  --csv              export a report as comma-separated values
+  --by <table>       CSV table: day (default), model, project or session
   --interval <ms>    dashboard refresh interval (default 1000)
   --demo             try the dashboard with simulated sessions
 ```
@@ -72,7 +74,14 @@ opus-5.5                     $72.10  ██████████████�
 sonnet-5.5                    $9.10  ██                   11%
 ```
 
-`tokentop report --json` returns the same data for spreadsheets, dashboards or CI budgets.
+Use `tokentop report --json` for the full report or export one table to a spreadsheet:
+
+```sh
+tokentop report --days 7 --csv > daily.csv
+tokentop report --csv --by project > projects.csv
+```
+
+The daily CSV includes zero-usage days and uses raw numbers: `date,cost,turns,input,output,cache_write,cache_read`. Use `--by model` or `--by project` for costs by name. `--by session` exports IDs, projects, costs, turns and timestamps without prompt text or titles.
 
 ### In Claude Code's status line
 
@@ -110,7 +119,7 @@ Everything runs locally. tokentop only **reads** files under `~/.claude/projects
 
 - [ ] More agents: Codex CLI, Gemini CLI, Aider, OpenCode. **Adding one is a single file**, see below
 - [ ] Budgets and alerts (`--budget 20/day`, desktop notification)
-- [ ] CSV export
+- [x] CSV export
 - [ ] Per-subagent breakdown
 
 ## Contributing

@@ -46,6 +46,25 @@ export function buildReport(store, days, now = Date.now()) {
   return { from, to: rows.at(-1)[0], total, daily, models: sorted(models), projects: sorted(projects), sessions };
 }
 
+function csvCell(value) {
+  const s = String(value ?? '');
+  return /[",\r\n]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s;
+}
+
+export function printCsv(r, by = 'day', out = process.stdout) {
+  const row = (...values) => out.write(values.map(csvCell).join(',') + '\n');
+  if (by === 'model' || by === 'project') {
+    row(by, 'cost');
+    for (const [name, cost] of Object.entries(by === 'model' ? r.models : r.projects)) row(name, cost);
+  } else if (by === 'session') {
+    row('session', 'project', 'cost', 'turns', 'start', 'end');
+    for (const s of r.sessions) row(s.id, s.project, s.cost, s.turns, s.start, s.end);
+  } else {
+    row('date', 'cost', 'turns', 'input', 'output', 'cache_write', 'cache_read');
+    for (const d of r.daily) row(d.date, d.cost, d.turns, d.input, d.output, d.cacheWrite, d.cacheRead);
+  }
+}
+
 export function printReport(r, out = process.stdout) {
   const w = (s = '') => out.write(s + '\n');
   w(`${c.bold('tokentop report')} ${c.dim(`· ${r.from} → ${r.to}`)}`);

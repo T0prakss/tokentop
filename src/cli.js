@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { Monitor } from './monitor.js';
 import { TUI } from './tui.js';
 import { DemoMonitor } from './demo.js';
-import { buildReport, printReport } from './report.js';
+import { buildReport, printReport, printCsv } from './report.js';
 import { fmtCost } from './format.js';
 import { dayKey } from './store.js';
 
@@ -18,6 +18,8 @@ Usage
 Options
   -d, --days <n>     how many days of history to load (default 30, 0 = all)
   --json             machine-readable output (report, status)
+  --csv              export a report as comma-separated values
+  --by <table>       CSV table: day (default), model, project or session
   --interval <ms>    dashboard refresh interval (default 1000)
   --demo             try the dashboard with simulated sessions
   -v, --version      print version
@@ -46,12 +48,21 @@ export function parseArgs(argv) {
     else if (a === '-d' || a === '--days') opts.days = Number(next());
     else if (a.startsWith('--days=')) opts.days = Number(a.slice(7));
     else if (a === '--json') opts.json = true;
+    else if (a === '--csv') opts.csv = true;
+    else if (a === '--by') opts.by = next();
+    else if (a.startsWith('--by=')) opts.by = a.slice(5);
     else if (a === '--demo') opts.demo = true;
     else if (a === '--interval') opts.interval = Math.max(200, Number(next()) || 1000);
     else if (['report', 'status', 'top'].includes(a)) opts.cmd = a;
     else throw new Error(`Unknown argument: ${a}`);
   }
   if (opts.days !== undefined && !(opts.days >= 0)) throw new Error('--days must be a number >= 0');
+  if (opts.csv && opts.json) throw new Error('choose either --csv or --json');
+  if (opts.csv && !['report', 'help', 'version'].includes(opts.cmd)) throw new Error('--csv requires report');
+  if (opts.by !== undefined) {
+    if (!opts.csv) throw new Error('--by requires --csv');
+    if (!['day', 'model', 'project', 'session'].includes(opts.by)) throw new Error('--by must be day, model, project or session');
+  }
   return opts;
 }
 
@@ -92,6 +103,7 @@ export async function main(argv = process.argv.slice(2)) {
     const span = days || Math.max(1, m.store.days.size && daysSinceOldest(m.store));
     const r = buildReport(m.store, span);
     if (opts.json) console.log(JSON.stringify(r, null, 2));
+    else if (opts.csv) printCsv(r, opts.by);
     else printReport(r);
     return;
   }
